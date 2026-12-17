@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="64" viewBox="0 0 360 64"><title>najrul.com</title>
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#9416A4"/><stop offset="1" stop-color="#6E40C9"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".35"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="358" height="62" rx="31" fill="url(#g)"/>
+<rect x="1" y="1" width="358" height="62" rx="31" fill="none" stroke="url(#s)" stroke-width="2"/>
+<circle cx="34" cy="32" r="20" fill="#ffffff" fill-opacity=".15"/>
+<g fill="none" stroke="#fff" stroke-width="2"><circle cx="34" cy="32" r="11"/><ellipse cx="34" cy="32" rx="4.8" ry="11"/><path d="M23 32h22M25 26.5h18M25 37.5h18"/></g>
+<text x="66" y="27" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#ffffff" fill-opacity=".75" letter-spacing="1.5">MY PORTFOLIO</text>
+<text x="66" y="46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">najrul.com</text>
+<circle cx="326" cy="32" r="18" fill="#ffffff"/>
+<path d="M319 32h13M327 26l6 6-6 6" fill="none" stroke="#9416A4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
